@@ -378,7 +378,6 @@
 {"asn":211955,"rir":"ripencc","domain":"notbad.cloud","cc":"RU","asname":"NOTBADHOSTING"}
 {"asn":212017,"rir":"ripencc","domain":"cubilloconstrucciones.com","cc":"ES","asname":"CUBILLO"}
 {"asn":212283,"rir":"ripencc","domain":"rosa-holidays.com","cc":"BG","asname":"ROZA-AS"}
-{"asn":212448,"rir":"ripencc","domain":"turkbil.com.tr","cc":"TR","asname":"turkbil"}
 {"asn":212622,"rir":"ripencc","domain":"livecomm","cc":"UA","asname":"LIVECOMM-AS"}
 {"asn":212651,"rir":"ripencc","domain":"d-conect","cc":"UA","asname":"D-CONECT-AS"}
 {"asn":212666,"rir":"ripencc","domain":"eksenbilisim.com.tr","cc":"TR","asname":"ipv4-net"}
@@ -452,6 +451,7 @@
 {"asn":327837,"rir":"afrinic","domain":"seyix.sc","cc":"SC","asname":"SEY-IX-MANAGEMENT"}
 {"asn":327952,"rir":"afrinic","domain":"ntel.com.ng","cc":"NG","asname":"AS-NATCOM"}
 {"asn":328095,"rir":"afrinic","domain":"bluegate-exchange.co.za","cc":"ZA","asname":"BLUEGATE-EXCHANGE-AS"}
+{"asn":328833,"rir":"afrinic","domain":"flashwisp.com.ng","cc":"NG","asname":"FW-AS"}
 {"asn":328958,"rir":"afrinic","domain":"cybrscrb.com","cc":"SC","asname":"CL21-AS"}
 {"asn":329007,"rir":"afrinic","domain":"elende.ao","cc":"AO","asname":"ELENDE"}
 {"asn":394082,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"GOOGLE-PEER"}
@@ -479,4 +479,4 @@
 {"asn":402253,"rir":"arin","domain":"skntelecom.com","cc":"KN","asname":"SKN-NETWORK-1"}
 {"asn":402647,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NETRONEX_SOLUTIONS"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
-{"type":"metadata","timestamp":1796081204,"size":42927,"records":481,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1796124404,"size":42927,"records":481,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
