@@ -1162,12 +1162,12 @@
   },
   {
    "cidr": "62.60.226.0/24",
-   "sblid": "SBL671779",
+   "sblid": "SBL697779",
    "rir": "ripencc"
   },
   {
    "cidr": "62.60.226.0/24",
-   "sblid": "SBL697779",
+   "sblid": "SBL671779",
    "rir": "ripencc"
   },
   {
@@ -1504,6 +1504,10 @@
    "cidr": "81.94.159.0/24",
    "sblid": "SBL639846",
    "rir": "ripencc"
+  },
+  {
+   "cidr": "81.199.26.0/24",
+   "sblid": "SBL701560"
   },
   {
    "cidr": "82.135.156.0/23",
@@ -8632,8 +8636,8 @@
   },
   {
    "type": "metadata",
-   "timestamp": 1796036204,
-   "records": 1726
+   "timestamp": 1796063204,
+   "records": 1727
   }
  ],
  "ipv6": [
