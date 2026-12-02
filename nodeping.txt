@@ -36,7 +36,7 @@ pinghostuk.nodeping.com 2a01:a500:2604:10::10
 pinghostuk.nodeping.com 78.110.173.218
 pinghostfi.nodeping.com 95.216.64.250
 pinghostfi.nodeping.com 2a01:4f9:2b:105::2
-pinghostam.nodeping.com 2406:d500:7:2::43
+pinghostam.nodeping.com 2406:d500:7:41::a
 pinghostam.nodeping.com 144.48.37.241
 pinghostau.nodeping.com 2401:c080:1800:1513:5400:5ff:fe62:f221
 pinghostau.nodeping.com 45.77.48.69
