@@ -8,7 +8,7 @@ firewall allowlists, blocklists and network filters.
 
 ## Contents
 
-##### last updated: Wed, 02 Dec 2026 00:01:02 UTC
+##### last updated: Wed, 02 Dec 2026 12:01:10 UTC
 
 | File | Provider | Category | Source |
 | --- | --- | --- | --- |
