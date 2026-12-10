@@ -1202,12 +1202,12 @@
   },
   {
    "cidr": "62.60.226.0/24",
-   "sblid": "SBL697779",
+   "sblid": "SBL671779",
    "rir": "ripencc"
   },
   {
    "cidr": "62.60.226.0/24",
-   "sblid": "SBL671779",
+   "sblid": "SBL697779",
    "rir": "ripencc"
   },
   {
@@ -2888,7 +2888,7 @@
   {
    "cidr": "103.192.228.0/22",
    "sblid": "SBL310419",
-   "rir": "apnic"
+   "rir": "ripencc"
   },
   {
    "cidr": "103.193.148.0/24",
@@ -4918,11 +4918,6 @@
   {
    "cidr": "185.36.82.0/23",
    "sblid": "SBL619177",
-   "rir": "ripencc"
-  },
-  {
-   "cidr": "185.37.195.0/24",
-   "sblid": "SBL682242",
    "rir": "ripencc"
   },
   {
@@ -8787,8 +8782,8 @@
   },
   {
    "type": "metadata",
-   "timestamp": 1796745404,
-   "records": 1757
+   "timestamp": 1796828204,
+   "records": 1756
   }
  ],
  "ipv6": [
@@ -8876,10 +8871,6 @@
    "cidr": "2001:67c:f38::/48",
    "sblid": "SBL675589",
    "rir": "ripencc"
-  },
-  {
-   "cidr": "2001:67c:2640::/48",
-   "sblid": "SBL701695"
   },
   {
    "cidr": "2001:67c:2dbc::/48",
@@ -9248,8 +9239,8 @@
   },
   {
    "type": "metadata",
-   "timestamp": 1796720204,
-   "records": 91
+   "timestamp": 1796828204,
+   "records": 90
   }
  ]
 }
