@@ -876,6 +876,10 @@
    "rir": "apnic"
   },
   {
+   "cidr": "45.125.65.0/24",
+   "sblid": "SBL701760"
+  },
+  {
    "cidr": "45.125.66.0/24",
    "sblid": "SBL625544",
    "rir": "apnic"
@@ -1071,6 +1075,11 @@
    "rir": "afrinic"
   },
   {
+   "cidr": "45.225.135.0/24",
+   "sblid": "SBL701273",
+   "rir": "lacnic"
+  },
+  {
    "cidr": "45.230.66.0/24",
    "sblid": "SBL681084",
    "rir": "lacnic"
@@ -1197,12 +1206,12 @@
   },
   {
    "cidr": "62.60.226.0/24",
-   "sblid": "SBL671779",
+   "sblid": "SBL697779",
    "rir": "ripencc"
   },
   {
    "cidr": "62.60.226.0/24",
-   "sblid": "SBL697779",
+   "sblid": "SBL671779",
    "rir": "ripencc"
   },
   {
@@ -3761,6 +3770,10 @@
    "rir": "ripencc"
   },
   {
+   "cidr": "138.226.239.0/24",
+   "sblid": "SBL701762"
+  },
+  {
    "cidr": "138.241.0.0/16",
    "sblid": "SBL386948",
    "rir": "arin"
@@ -4046,11 +4059,6 @@
    "rir": "arin"
   },
   {
-   "cidr": "154.81.166.0/24",
-   "sblid": "SBL701277",
-   "rir": "afrinic"
-  },
-  {
    "cidr": "154.85.48.0/21",
    "sblid": "SBL639393",
    "rir": "afrinic"
@@ -4133,11 +4141,6 @@
   {
    "cidr": "156.247.40.0/24",
    "sblid": "SBL699315",
-   "rir": "afrinic"
-  },
-  {
-   "cidr": "156.247.54.0/24",
-   "sblid": "SBL698412",
    "rir": "afrinic"
   },
   {
@@ -4383,11 +4386,6 @@
   {
    "cidr": "167.87.0.0/16",
    "sblid": "SBL701163",
-   "rir": "ripencc"
-  },
-  {
-   "cidr": "167.148.201.0/24",
-   "sblid": "SBL700504",
    "rir": "ripencc"
   },
   {
@@ -5026,6 +5024,10 @@
    "rir": "ripencc"
   },
   {
+   "cidr": "185.136.15.0/24",
+   "sblid": "SBL701775"
+  },
+  {
    "cidr": "185.137.98.0/24",
    "sblid": "SBL627582",
    "rir": "ripencc"
@@ -5123,11 +5125,6 @@
   {
    "cidr": "185.232.45.0/24",
    "sblid": "SBL618810",
-   "rir": "ripencc"
-  },
-  {
-   "cidr": "185.235.167.0/24",
-   "sblid": "SBL700883",
    "rir": "ripencc"
   },
   {
@@ -8762,7 +8759,7 @@
   },
   {
    "type": "metadata",
-   "timestamp": 1797366404,
+   "timestamp": 1797449204,
    "records": 1752
   }
  ],
