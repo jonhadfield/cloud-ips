@@ -341,6 +341,10 @@
    "rir": "ripencc"
   },
   {
+   "cidr": "31.56.54.0/24",
+   "sblid": "SBL701792"
+  },
+  {
    "cidr": "31.57.184.0/24",
    "sblid": "SBL694577",
    "rir": "ripencc"
@@ -877,7 +881,8 @@
   },
   {
    "cidr": "45.125.65.0/24",
-   "sblid": "SBL701760"
+   "sblid": "SBL701760",
+   "rir": "apnic"
   },
   {
    "cidr": "45.125.66.0/24",
@@ -1206,12 +1211,12 @@
   },
   {
    "cidr": "62.60.226.0/24",
-   "sblid": "SBL697779",
+   "sblid": "SBL671779",
    "rir": "ripencc"
   },
   {
    "cidr": "62.60.226.0/24",
-   "sblid": "SBL671779",
+   "sblid": "SBL697779",
    "rir": "ripencc"
   },
   {
@@ -3771,7 +3776,8 @@
   },
   {
    "cidr": "138.226.239.0/24",
-   "sblid": "SBL701762"
+   "sblid": "SBL701762",
+   "rir": "ripencc"
   },
   {
    "cidr": "138.241.0.0/16",
@@ -5025,7 +5031,8 @@
   },
   {
    "cidr": "185.136.15.0/24",
-   "sblid": "SBL701775"
+   "sblid": "SBL701775",
+   "rir": "ripencc"
   },
   {
    "cidr": "185.137.98.0/24",
@@ -5500,7 +5507,7 @@
   {
    "cidr": "192.119.173.0/24",
    "sblid": "SBL683469",
-   "rir": "arin"
+   "rir": "ripencc"
   },
   {
    "cidr": "192.124.123.0/24",
@@ -5715,6 +5722,11 @@
   {
    "cidr": "193.30.241.0/24",
    "sblid": "SBL694568",
+   "rir": "ripencc"
+  },
+  {
+   "cidr": "193.31.6.0/24",
+   "sblid": "SBL642217",
    "rir": "ripencc"
   },
   {
@@ -8759,8 +8771,8 @@
   },
   {
    "type": "metadata",
-   "timestamp": 1797449204,
-   "records": 1752
+   "timestamp": 1797506804,
+   "records": 1754
   }
  ],
  "ipv6": [
@@ -9095,6 +9107,11 @@
    "rir": "ripencc"
   },
   {
+   "cidr": "2a0f:8a40::/29",
+   "sblid": "SBL642218",
+   "rir": "ripencc"
+  },
+  {
    "cidr": "2a10:2f01:215::/48",
    "sblid": "SBL647148",
    "rir": "ripencc"
@@ -9216,8 +9233,8 @@
   },
   {
    "type": "metadata",
-   "timestamp": 1797364604,
-   "records": 90
+   "timestamp": 1797506804,
+   "records": 91
   }
  ]
 }
