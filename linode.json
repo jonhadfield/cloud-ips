@@ -1,6 +1,6 @@
 {
-  "etag": "\"6b23b2aa-2f1b5\"",
-  "lastModified": "2026-12-17T10:00:10Z",
+  "etag": "\"6b250425-2f1fa\"",
+  "lastModified": "2026-12-18T10:00:05Z",
   "records": [
     {
       "alpha2code": "US",
@@ -673,6 +673,20 @@
       "postalCode": "",
       "prefix": "2600:3c0f:58::/48",
       "region": "MX-QUE"
+    },
+    {
+      "alpha2code": "US",
+      "city": "Chicago",
+      "postalCode": "",
+      "prefix": "2600:3c21::/32",
+      "region": "US-IL"
+    },
+    {
+      "alpha2code": "US",
+      "city": "Chicago",
+      "postalCode": "",
+      "prefix": "2600:3c0f:61::/48",
+      "region": "US-IL"
     },
     {
       "alpha2code": "US",
