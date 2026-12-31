@@ -1,6 +1,6 @@
 {
-    "creationDate": "2026-12-15T20:26:28.535279",
-    "syncToken": 1797366388,
+    "creationDate": "2026-12-31T02:02:24.158955",
+    "syncToken": 1798682544,
     "items": [
         {
             "network": "52.82.172.0",
@@ -2611,6 +2611,86 @@
                 "egress"
             ],
             "perimeter": "commercial"
+        },
+        {
+            "network": "24.110.111.205",
+            "mask_len": 32,
+            "cidr": "24.110.111.205/32",
+            "mask": "255.255.255.255",
+            "region": [
+                "global"
+            ],
+            "product": [
+                "email"
+            ],
+            "direction": [
+                "egress"
+            ],
+            "perimeter": "fedramp-moderate"
+        },
+        {
+            "network": "24.110.111.206",
+            "mask_len": 31,
+            "cidr": "24.110.111.206/31",
+            "mask": "255.255.255.254",
+            "region": [
+                "global"
+            ],
+            "product": [
+                "email"
+            ],
+            "direction": [
+                "egress"
+            ],
+            "perimeter": "fedramp-moderate"
+        },
+        {
+            "network": "24.110.111.208",
+            "mask_len": 30,
+            "cidr": "24.110.111.208/30",
+            "mask": "255.255.255.252",
+            "region": [
+                "global"
+            ],
+            "product": [
+                "email"
+            ],
+            "direction": [
+                "egress"
+            ],
+            "perimeter": "fedramp-moderate"
+        },
+        {
+            "network": "24.110.111.212",
+            "mask_len": 31,
+            "cidr": "24.110.111.212/31",
+            "mask": "255.255.255.254",
+            "region": [
+                "global"
+            ],
+            "product": [
+                "email"
+            ],
+            "direction": [
+                "egress"
+            ],
+            "perimeter": "fedramp-moderate"
+        },
+        {
+            "network": "24.110.111.214",
+            "mask_len": 32,
+            "cidr": "24.110.111.214/32",
+            "mask": "255.255.255.255",
+            "region": [
+                "global"
+            ],
+            "product": [
+                "email"
+            ],
+            "direction": [
+                "egress"
+            ],
+            "perimeter": "fedramp-moderate"
         },
         {
             "network": "104.192.137.0",
