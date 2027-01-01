@@ -3,88 +3,88 @@
     {
       "connection_name": "al-tia.prod.surfshark.com",
       "ipv4": [
-        "172.216.15.117",
-        "172.216.14.99"
+        "172.216.15.141",
+        "172.216.15.139"
       ],
       "ipv6": null
     },
     {
       "connection_name": "dz-alg.prod.surfshark.com",
       "ipv4": [
-        "62.197.144.18",
-        "62.197.144.101"
+        "62.197.144.131",
+        "62.197.144.52"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ad-leu.prod.surfshark.com",
       "ipv4": [
-        "62.197.152.165",
-        "62.197.152.163"
+        "62.197.152.181",
+        "62.197.152.179"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ar-bua.prod.surfshark.com",
       "ipv4": [
-        "89.117.41.53",
-        "89.117.41.51"
+        "89.117.41.163",
+        "89.117.41.83"
       ],
       "ipv6": null
     },
     {
       "connection_name": "am-evn.prod.surfshark.com",
       "ipv4": [
-        "92.62.120.99",
-        "92.62.120.101"
+        "92.62.120.85",
+        "92.62.120.83"
       ],
       "ipv6": null
     },
     {
       "connection_name": "au-per.prod.surfshark.com",
       "ipv4": [
-        "124.150.139.45",
-        "124.150.139.43"
+        "124.150.139.85",
+        "124.150.139.83"
       ],
       "ipv6": null
     },
     {
       "connection_name": "au-adl.prod.surfshark.com",
       "ipv4": [
-        "86.38.100.8",
-        "86.38.100.10"
+        "103.214.20.205",
+        "103.214.20.203"
       ],
       "ipv6": null
     },
     {
       "connection_name": "au-bne.prod.surfshark.com",
       "ipv4": [
-        "144.48.39.125",
-        "144.48.39.123"
+        "86.38.102.10",
+        "86.38.102.8"
       ],
       "ipv6": null
     },
     {
       "connection_name": "au-mel.prod.surfshark.com",
       "ipv4": [
-        "195.86.27.12",
-        "195.86.27.14"
+        "144.48.38.21",
+        "144.48.38.19"
       ],
       "ipv6": null
     },
     {
       "connection_name": "au-syd.prod.surfshark.com",
       "ipv4": [
-        "138.199.33.72",
-        "45.248.76.229"
+        "149.88.101.12",
+        "149.88.101.14"
       ],
       "ipv6": null
     },
     {
       "connection_name": "at-vie.prod.surfshark.com",
       "ipv4": [
-        "87.249.133.12",
-        "87.249.133.66"
+        "37.19.195.72",
+        "89.187.168.34"
       ],
       "ipv6": null
     },
@@ -99,32 +99,32 @@
     {
       "connection_name": "bs-nas.prod.surfshark.com",
       "ipv4": [
-        "62.197.145.52",
-        "62.197.145.50"
+        "62.197.145.18",
+        "62.197.145.20"
       ],
       "ipv6": null
     },
     {
       "connection_name": "bd-dac.prod.surfshark.com",
       "ipv4": [
-        "62.197.153.51",
-        "62.197.153.49"
+        "62.197.153.54",
+        "62.197.153.56"
       ],
       "ipv6": null
     },
     {
       "connection_name": "be-anr.prod.surfshark.com",
       "ipv4": [
-        "188.95.55.25",
-        "188.95.55.30"
+        "188.95.55.8",
+        "188.95.54.55"
       ],
       "ipv6": null
     },
     {
       "connection_name": "be-bru.prod.surfshark.com",
       "ipv4": [
-        "146.70.123.173",
-        "146.70.123.171"
+        "5.253.205.211",
+        "5.253.205.213"
       ],
       "ipv6": null
     },
@@ -147,88 +147,88 @@
     {
       "connection_name": "bo-sre.prod.surfshark.com",
       "ipv4": [
-        "194.169.171.36",
-        "194.169.171.34"
+        "194.169.171.34",
+        "194.169.171.36"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ba-sjj.prod.surfshark.com",
       "ipv4": [
-        "89.117.46.37",
-        "89.117.46.35"
+        "89.117.46.35",
+        "89.117.46.37"
       ],
       "ipv6": null
     },
     {
       "connection_name": "br-sao.prod.surfshark.com",
       "ipv4": [
-        "138.199.58.37",
-        "146.70.248.3"
+        "138.199.58.35",
+        "149.102.251.163"
       ],
       "ipv6": null
     },
     {
       "connection_name": "bn-bwn.prod.surfshark.com",
       "ipv4": [
-        "62.197.158.46",
-        "62.197.158.44"
+        "62.197.158.39",
+        "62.197.158.41"
       ],
       "ipv6": null
     },
     {
       "connection_name": "bg-sof.prod.surfshark.com",
       "ipv4": [
-        "185.9.16.109",
-        "185.9.16.107"
+        "185.9.16.99",
+        "185.9.16.101"
       ],
       "ipv6": null
     },
     {
       "connection_name": "kh-pnh.prod.surfshark.com",
       "ipv4": [
-        "62.197.146.19",
-        "62.197.146.17"
+        "62.197.146.27",
+        "62.197.146.29"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ca-mon.prod.surfshark.com",
       "ipv4": [
-        "37.120.205.149",
-        "37.120.205.147"
+        "62.93.167.95",
+        "62.93.167.98"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ca-tor.prod.surfshark.com",
       "ipv4": [
-        "149.88.98.28",
-        "149.88.98.26"
+        "149.88.98.33",
+        "149.88.98.30"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ca-van.prod.surfshark.com",
       "ipv4": [
-        "216.246.31.67",
-        "216.246.31.65"
+        "149.22.81.135",
+        "149.22.81.175"
       ],
       "ipv6": null
     },
     {
       "connection_name": "cl-san.prod.surfshark.com",
       "ipv4": [
-        "149.88.104.39",
-        "149.88.104.41"
+        "149.88.104.41",
+        "149.88.104.39"
       ],
       "ipv6": null
     },
     {
       "connection_name": "co-bog.prod.surfshark.com",
       "ipv4": [
-        "149.88.111.66",
-        "149.88.111.68"
+        "149.88.111.78",
+        "149.88.111.76"
       ],
       "ipv6": null
     },
@@ -243,104 +243,104 @@
     {
       "connection_name": "hr-zag.prod.surfshark.com",
       "ipv4": [
-        "149.102.247.139",
-        "149.102.247.137"
+        "149.102.247.143",
+        "149.102.247.141"
       ],
       "ipv6": null
     },
     {
       "connection_name": "cy-nic.prod.surfshark.com",
       "ipv4": [
-        "84.46.131.99",
-        "84.46.131.101"
+        "84.46.131.37",
+        "84.46.131.35"
       ],
       "ipv6": null
     },
     {
       "connection_name": "cz-prg.prod.surfshark.com",
       "ipv4": [
-        "185.242.6.125",
-        "185.242.6.123"
+        "185.242.6.91",
+        "185.242.6.93"
       ],
       "ipv6": null
     },
     {
       "connection_name": "dk-cph.prod.surfshark.com",
       "ipv4": [
-        "146.70.92.3",
-        "146.70.92.5"
+        "185.236.203.13",
+        "146.70.92.19"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ec-uio.prod.surfshark.com",
       "ipv4": [
-        "92.62.122.20",
-        "92.62.122.18"
+        "92.62.122.36",
+        "92.62.122.34"
       ],
       "ipv6": null
     },
     {
       "connection_name": "eg-cai.prod.surfshark.com",
       "ipv4": [
-        "62.197.147.69",
-        "62.197.147.67"
+        "62.197.147.67",
+        "62.197.147.69"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ee-tll.prod.surfshark.com",
       "ipv4": [
-        "185.174.159.119",
-        "185.174.159.107"
+        "185.174.159.113",
+        "185.174.159.109"
       ],
       "ipv6": null
     },
     {
       "connection_name": "fi-hel.prod.surfshark.com",
       "ipv4": [
-        "193.56.113.46",
-        "193.56.113.48"
+        "193.56.113.18",
+        "193.56.113.16"
       ],
       "ipv6": null
     },
     {
       "connection_name": "fr-par.prod.surfshark.com",
       "ipv4": [
-        "146.70.194.221",
-        "85.204.70.117"
+        "85.204.70.111",
+        "85.204.70.113"
       ],
       "ipv6": null
     },
     {
       "connection_name": "fr-bod.prod.surfshark.com",
       "ipv4": [
-        "83.94.88.24",
-        "83.94.88.22"
+        "83.94.88.14",
+        "83.94.88.12"
       ],
       "ipv6": null
     },
     {
       "connection_name": "fr-mrs.prod.surfshark.com",
       "ipv4": [
-        "138.199.16.130",
-        "138.199.16.140"
+        "103.93.42.33",
+        "103.93.42.21"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ge-tbs.prod.surfshark.com",
       "ipv4": [
-        "83.97.115.34",
-        "83.97.115.36"
+        "83.97.115.18",
+        "83.97.115.20"
       ],
       "ipv6": null
     },
     {
       "connection_name": "de-fra.prod.surfshark.com",
       "ipv4": [
-        "91.199.118.58",
-        "188.95.65.40"
+        "149.88.19.90",
+        "149.88.19.88"
       ],
       "ipv6": null
     },
@@ -348,34 +348,6 @@
       "connection_name": "de-fra-st002.prod.surfshark.com",
       "ipv4": [
         "45.87.212.181"
-      ],
-      "ipv6": null
-    },
-    {
-      "connection_name": "de-fra-st007.prod.surfshark.com",
-      "ipv4": [
-        "149.34.246.35"
-      ],
-      "ipv6": null
-    },
-    {
-      "connection_name": "de-fra-st006.prod.surfshark.com",
-      "ipv4": [
-        "169.150.209.214"
-      ],
-      "ipv6": null
-    },
-    {
-      "connection_name": "de-fra-st003.prod.surfshark.com",
-      "ipv4": [
-        "45.87.212.183"
-      ],
-      "ipv6": null
-    },
-    {
-      "connection_name": "de-fra-st005.prod.surfshark.com",
-      "ipv4": [
-        "195.181.174.228"
       ],
       "ipv6": null
     },
@@ -394,122 +366,158 @@
       "ipv6": null
     },
     {
+      "connection_name": "de-fra-st005.prod.surfshark.com",
+      "ipv4": [
+        "195.181.174.228"
+      ],
+      "ipv6": null
+    },
+    {
+      "connection_name": "de-fra-st006.prod.surfshark.com",
+      "ipv4": [
+        "169.150.209.214"
+      ],
+      "ipv6": null
+    },
+    {
+      "connection_name": "de-fra-st007.prod.surfshark.com",
+      "ipv4": [
+        "149.34.246.35"
+      ],
+      "ipv6": null
+    },
+    {
+      "connection_name": "de-fra-st003.prod.surfshark.com",
+      "ipv4": [
+        "45.87.212.183"
+      ],
+      "ipv6": null
+    },
+    {
       "connection_name": "de-ber.prod.surfshark.com",
       "ipv4": [
-        "86.38.98.53",
-        "86.38.98.51"
+        "86.38.98.13",
+        "86.38.98.11"
       ],
       "ipv6": null
     },
     {
       "connection_name": "gh-acc.prod.surfshark.com",
       "ipv4": [
-        "172.216.244.18",
-        "172.216.244.20"
+        "172.216.244.20",
+        "172.216.244.18"
       ],
       "ipv6": null
     },
     {
       "connection_name": "gr-ath.prod.surfshark.com",
       "ipv4": [
-        "149.102.246.106",
-        "149.102.246.103"
+        "149.102.246.98",
+        "149.102.246.100"
       ],
       "ipv6": null
     },
     {
       "connection_name": "gl-goh.prod.surfshark.com",
       "ipv4": [
-        "92.62.123.101",
-        "92.62.123.99"
+        "92.62.123.99",
+        "92.62.123.101"
       ],
       "ipv6": null
     },
     {
       "connection_name": "hk-hkg.prod.surfshark.com",
       "ipv4": [
-        "146.70.250.133",
-        "156.146.45.202"
+        "156.146.45.196",
+        "138.199.62.149"
       ],
       "ipv6": null
     },
     {
       "connection_name": "hu-bud.prod.surfshark.com",
       "ipv4": [
-        "79.127.182.4",
-        "79.127.182.2"
+        "146.70.120.37",
+        "146.70.120.35"
       ],
       "ipv6": null
     },
     {
       "connection_name": "is-rkv.prod.surfshark.com",
       "ipv4": [
-        "45.139.252.114",
-        "45.139.252.112"
+        "45.139.252.107",
+        "45.139.252.109"
       ],
       "ipv6": null
     },
     {
       "connection_name": "in-del.prod.surfshark.com",
       "ipv4": [
-        "92.62.121.69",
-        "92.62.121.67"
+        "92.62.121.165",
+        "92.62.121.163"
       ],
       "ipv6": null
     },
     {
       "connection_name": "in-mum.prod.surfshark.com",
       "ipv4": [
-        "176.227.240.45",
-        "176.227.240.43"
+        "176.227.240.58",
+        "176.227.240.60"
       ],
       "ipv6": null
     },
     {
       "connection_name": "id-jak.prod.surfshark.com",
       "ipv4": [
-        "93.185.162.146",
-        "93.185.162.148"
+        "93.185.162.117",
+        "93.185.162.115"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ie-dub.prod.surfshark.com",
       "ipv4": [
-        "149.34.242.37",
-        "149.34.242.79"
+        "149.34.242.94",
+        "149.34.242.39"
       ],
       "ipv6": null
     },
     {
       "connection_name": "im-iom.prod.surfshark.com",
       "ipv4": [
-        "62.197.148.69",
-        "62.197.148.67"
+        "62.197.148.53",
+        "62.197.148.51"
       ],
       "ipv6": null
     },
     {
       "connection_name": "il-tlv.prod.surfshark.com",
       "ipv4": [
-        "169.150.227.137",
-        "169.150.227.135"
+        "169.150.227.147",
+        "169.150.227.145"
       ],
       "ipv6": null
     },
     {
       "connection_name": "it-mil.prod.surfshark.com",
       "ipv4": [
-        "146.70.182.93",
-        "146.70.182.91"
+        "146.70.182.77",
+        "146.70.182.75"
       ],
       "ipv6": null
     },
     {
       "connection_name": "it-rom.prod.surfshark.com",
       "ipv4": [
-        "185.183.105.5",
-        "185.183.105.3"
+        "37.120.207.243",
+        "37.120.207.245"
+      ],
+      "ipv6": null
+    },
+    {
+      "connection_name": "jp-tok.prod.surfshark.com",
+      "ipv4": [
+        "93.118.41.112",
+        "93.118.41.104"
       ],
       "ipv6": null
     },
@@ -528,13 +536,6 @@
       "ipv6": null
     },
     {
-      "connection_name": "jp-tok-st017.prod.surfshark.com",
-      "ipv4": [
-        "37.19.205.179"
-      ],
-      "ipv6": null
-    },
-    {
       "connection_name": "jp-tok-st014.prod.surfshark.com",
       "ipv4": [
         "37.19.205.187"
@@ -549,14 +550,6 @@
       "ipv6": null
     },
     {
-      "connection_name": "jp-tok.prod.surfshark.com",
-      "ipv4": [
-        "93.118.41.94",
-        "93.118.41.96"
-      ],
-      "ipv6": null
-    },
-    {
       "connection_name": "jp-tok-st022.prod.surfshark.com",
       "ipv4": [
         "37.19.205.162"
@@ -567,13 +560,6 @@
       "connection_name": "jp-tok-st018.prod.surfshark.com",
       "ipv4": [
         "37.19.205.182"
-      ],
-      "ipv6": null
-    },
-    {
-      "connection_name": "jp-tok-st016.prod.surfshark.com",
-      "ipv4": [
-        "37.19.205.177"
       ],
       "ipv6": null
     },
@@ -608,71 +594,72 @@
     {
       "connection_name": "kz-ura.prod.surfshark.com",
       "ipv4": [
-        "217.9.250.83",
-        "217.9.250.85"
+        "217.9.250.101",
+        "217.9.250.99"
       ],
       "ipv6": null
     },
     {
       "connection_name": "la-vte.prod.surfshark.com",
       "ipv4": [
-        "194.169.168.22",
-        "194.169.168.24"
+        "194.169.168.19",
+        "194.169.168.17"
       ],
       "ipv6": null
     },
     {
       "connection_name": "lv-rig.prod.surfshark.com",
       "ipv4": [
-        "80.246.31.74",
-        "80.246.31.76"
+        "159.148.58.12",
+        "159.148.58.14"
       ],
       "ipv6": null
     },
     {
       "connection_name": "li-qvu.prod.surfshark.com",
       "ipv4": [
-        "62.197.150.69",
-        "62.197.150.67"
+        "62.197.150.67",
+        "62.197.150.69"
       ],
       "ipv6": null
     },
     {
       "connection_name": "lt-vno.prod.surfshark.com",
       "ipv4": [
-        "62.197.149.117",
-        "62.197.149.115"
+        "62.197.149.121",
+        "62.197.149.105"
       ],
       "ipv6": null
     },
     {
       "connection_name": "lu-ste.prod.surfshark.com",
       "ipv4": [
-        "185.153.151.134",
-        "185.153.151.136"
+        "185.153.151.156",
+        "185.153.151.161"
       ],
       "ipv6": null
     },
     {
       "connection_name": "mo-mfm.prod.surfshark.com",
       "ipv4": [
-        "62.197.154.44",
-        "62.197.154.42"
+        "62.197.154.59",
+        "62.197.154.57"
       ],
       "ipv6": null
     },
     {
       "connection_name": "my-kul.prod.surfshark.com",
       "ipv4": [
-        "202.176.4.52"
+        "202.176.4.54",
+        "202.176.4.23"
       ],
       "ipv6": null
     },
     {
       "connection_name": "mt-mla.prod.surfshark.com",
       "ipv4": [
-        "86.38.103.35",
-        "86.38.103.37"
+        "86.38.103.53",
+        "86.38.103.51"
       ],
       "ipv6": null
     },
@@ -687,64 +674,64 @@
     {
       "connection_name": "mx-qro.prod.surfshark.com",
       "ipv4": [
-        "149.88.22.21",
-        "103.88.234.161"
+        "79.127.229.176",
+        "79.127.229.178"
       ],
       "ipv6": null
     },
     {
       "connection_name": "md-chi.prod.surfshark.com",
       "ipv4": [
-        "217.9.245.85",
-        "217.9.245.83"
+        "217.9.245.99",
+        "217.9.245.101"
       ],
       "ipv6": null
     },
     {
       "connection_name": "mc-mcm.prod.surfshark.com",
       "ipv4": [
-        "62.197.151.34",
-        "62.197.151.36"
+        "62.197.151.20",
+        "62.197.151.18"
       ],
       "ipv6": null
     },
     {
       "connection_name": "mn-uln.prod.surfshark.com",
       "ipv4": [
-        "62.197.155.67",
-        "62.197.155.69"
+        "62.197.155.53",
+        "62.197.155.51"
       ],
       "ipv6": null
     },
     {
       "connection_name": "me-tgd.prod.surfshark.com",
       "ipv4": [
-        "62.197.159.18",
-        "62.197.159.20"
+        "62.197.159.20",
+        "62.197.159.18"
       ],
       "ipv6": null
     },
     {
       "connection_name": "mm-nyt.prod.surfshark.com",
       "ipv4": [
-        "45.95.242.41",
-        "45.95.242.39"
+        "45.95.242.39",
+        "45.95.242.41"
       ],
       "ipv6": null
     },
     {
       "connection_name": "np-ktm.prod.surfshark.com",
       "ipv4": [
-        "194.169.170.39",
-        "194.169.170.41"
+        "194.169.170.51",
+        "194.169.170.49"
       ],
       "ipv6": null
     },
     {
       "connection_name": "nl-ams.prod.surfshark.com",
       "ipv4": [
-        "212.102.35.218",
-        "146.70.175.53"
+        "89.46.223.76",
+        "89.46.223.79"
       ],
       "ipv6": null
     },
@@ -758,8 +745,8 @@
     {
       "connection_name": "nz-akl.prod.surfshark.com",
       "ipv4": [
-        "62.93.164.236",
-        "62.93.164.238"
+        "180.149.231.13",
+        "180.149.231.11"
       ],
       "ipv6": null
     },
@@ -774,135 +761,128 @@
     {
       "connection_name": "mk-skp.prod.surfshark.com",
       "ipv4": [
-        "217.9.244.83",
-        "217.9.244.85"
+        "217.9.244.99",
+        "217.9.244.101"
       ],
       "ipv6": null
     },
     {
       "connection_name": "no-osl.prod.surfshark.com",
       "ipv4": [
-        "146.70.103.227",
-        "146.70.103.229"
+        "79.127.150.140",
+        "79.127.150.142"
       ],
       "ipv6": null
     },
     {
       "connection_name": "pk-khi.prod.surfshark.com",
       "ipv4": [
-        "151.244.60.17",
-        "151.244.60.19"
+        "151.244.60.27",
+        "151.244.60.29"
       ],
       "ipv6": null
     },
     {
       "connection_name": "pa-pac.prod.surfshark.com",
       "ipv4": [
-        "185.244.139.101",
-        "185.244.139.99"
+        "185.244.139.83",
+        "185.244.139.85"
       ],
       "ipv6": null
     },
     {
       "connection_name": "py-asu.prod.surfshark.com",
       "ipv4": [
-        "194.26.131.18",
-        "194.26.131.20"
+        "194.26.131.34",
+        "194.26.131.36"
       ],
       "ipv6": null
     },
     {
       "connection_name": "pe-lim.prod.surfshark.com",
       "ipv4": [
-        "95.173.223.108",
-        "95.173.223.110"
+        "95.173.223.115",
+        "95.173.223.113"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ph-mnl.prod.surfshark.com",
       "ipv4": [
-        "151.240.11.5",
-        "151.240.11.7"
+        "151.240.11.17",
+        "151.240.11.20"
       ],
       "ipv6": null
     },
     {
       "connection_name": "pl-gdn.prod.surfshark.com",
       "ipv4": [
-        "5.133.9.203",
-        "5.133.9.205"
+        "5.187.54.147",
+        "5.187.54.149"
       ],
       "ipv6": null
     },
     {
       "connection_name": "pl-waw.prod.surfshark.com",
       "ipv4": [
-        "45.134.212.33",
-        "45.134.212.250"
+        "45.134.212.250",
+        "45.134.212.228"
       ],
       "ipv6": null
     },
     {
       "connection_name": "pt-opo.prod.surfshark.com",
       "ipv4": [
-        "103.192.205.10",
-        "103.192.205.12"
+        "103.192.205.54",
+        "103.192.205.60"
       ],
       "ipv6": null
     },
     {
       "connection_name": "pt-lis.prod.surfshark.com",
       "ipv4": [
-        "149.88.20.87",
-        "149.88.20.85"
+        "149.88.20.116",
+        "149.88.20.114"
       ],
       "ipv6": null
     },
     {
       "connection_name": "pr-sju.prod.surfshark.com",
       "ipv4": [
-        "45.139.253.20",
-        "45.139.253.18"
+        "45.139.253.4",
+        "45.139.253.2"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ro-buc.prod.surfshark.com",
       "ipv4": [
-        "185.102.217.196",
-        "185.102.217.194"
+        "169.150.199.167",
+        "89.33.8.195"
       ],
       "ipv6": null
     },
     {
       "connection_name": "sa-ruh.prod.surfshark.com",
       "ipv4": [
-        "45.150.5.4",
-        "45.150.5.2"
+        "45.150.5.53",
+        "45.150.5.51"
       ],
       "ipv6": null
     },
     {
       "connection_name": "rs-beg.prod.surfshark.com",
       "ipv4": [
-        "146.70.111.85",
-        "146.70.111.83"
+        "37.120.193.229",
+        "37.120.193.227"
       ],
       "ipv6": null
     },
     {
       "connection_name": "sg-sng.prod.surfshark.com",
       "ipv4": [
-        "89.187.163.217",
-        "146.70.192.157"
-      ],
-      "ipv6": null
-    },
-    {
-      "connection_name": "sg-sng-st007.prod.surfshark.com",
-      "ipv4": [
-        "138.199.60.170"
+        "149.88.106.132",
+        "156.146.56.137"
       ],
       "ipv6": null
     },
@@ -910,6 +890,13 @@
       "connection_name": "sg-sng-st005.prod.surfshark.com",
       "ipv4": [
         "138.199.60.175"
+      ],
+      "ipv6": null
+    },
+    {
+      "connection_name": "sg-sng-st007.prod.surfshark.com",
+      "ipv4": [
+        "138.199.60.170"
       ],
       "ipv6": null
     },
@@ -944,128 +931,144 @@
     {
       "connection_name": "sk-bts.prod.surfshark.com",
       "ipv4": [
-        "185.76.8.217",
-        "185.76.8.215"
+        "146.70.114.187",
+        "146.70.114.189"
       ],
       "ipv6": null
     },
     {
       "connection_name": "si-lju.prod.surfshark.com",
       "ipv4": [
-        "195.158.249.29",
-        "195.158.249.27"
+        "195.158.249.19",
+        "195.158.249.21"
       ],
       "ipv6": null
     },
     {
       "connection_name": "za-jnb.prod.surfshark.com",
       "ipv4": [
-        "149.102.248.140",
-        "149.102.248.138"
+        "149.102.248.145",
+        "149.102.248.143"
       ],
       "ipv6": null
     },
     {
       "connection_name": "kr-seo.prod.surfshark.com",
       "ipv4": [
-        "61.97.248.26",
-        "61.97.248.24"
+        "82.26.199.20",
+        "82.26.199.22"
       ],
       "ipv6": null
     },
     {
       "connection_name": "es-bcn.prod.surfshark.com",
       "ipv4": [
-        "95.177.101.137",
-        "95.177.101.135"
+        "95.177.101.147",
+        "95.177.101.145"
       ],
       "ipv6": null
     },
     {
       "connection_name": "es-mad.prod.surfshark.com",
       "ipv4": [
-        "135.136.61.91",
-        "212.102.48.15"
+        "212.102.48.20",
+        "45.134.213.243"
       ],
       "ipv6": null
     },
     {
       "connection_name": "es-vlc.prod.surfshark.com",
       "ipv4": [
-        "193.19.207.100",
-        "193.19.207.102"
+        "193.19.207.98",
+        "193.19.207.96"
       ],
       "ipv6": null
     },
     {
       "connection_name": "lk-cmb.prod.surfshark.com",
       "ipv4": [
-        "62.197.156.36",
-        "62.197.156.34"
+        "62.197.156.20",
+        "62.197.156.18"
       ],
       "ipv6": null
     },
     {
       "connection_name": "se-sto.prod.surfshark.com",
       "ipv4": [
-        "130.195.218.203",
-        "130.195.218.205"
+        "185.76.9.39",
+        "185.76.9.34"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ch-zur.prod.surfshark.com",
       "ipv4": [
-        "169.150.197.49",
-        "169.150.197.47"
+        "84.39.112.99",
+        "89.37.173.41"
       ],
       "ipv6": null
     },
     {
       "connection_name": "tw-tai.prod.surfshark.com",
       "ipv4": [
-        "89.117.42.77",
-        "89.117.42.75"
+        "45.144.227.88",
+        "45.144.227.86"
       ],
       "ipv6": null
     },
     {
       "connection_name": "th-bkk.prod.surfshark.com",
       "ipv4": [
-        "151.240.88.115",
-        "151.240.88.117"
+        "151.240.88.117",
+        "151.240.88.115"
       ],
       "ipv6": null
     },
     {
       "connection_name": "tr-ist.prod.surfshark.com",
       "ipv4": [
-        "45.136.155.193",
-        "45.136.155.58"
+        "45.136.155.50",
+        "45.136.155.51"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ua-iev.prod.surfshark.com",
       "ipv4": [
-        "143.244.46.233",
-        "143.244.46.105"
+        "143.244.46.113",
+        "143.244.46.115"
       ],
       "ipv6": null
     },
     {
       "connection_name": "ae-dub.prod.surfshark.com",
       "ipv4": [
-        "192.228.119.13",
-        "192.228.119.11"
+        "192.228.119.19",
+        "192.228.119.7"
       ],
       "ipv6": null
     },
     {
       "connection_name": "uk-man.prod.surfshark.com",
       "ipv4": [
-        "103.219.21.40",
-        "103.219.21.106"
+        "91.90.121.211",
+        "103.219.21.10"
+      ],
+      "ipv6": null
+    },
+    {
+      "connection_name": "uk-gla.prod.surfshark.com",
+      "ipv4": [
+        "188.240.58.125",
+        "188.240.58.123"
+      ],
+      "ipv6": null
+    },
+    {
+      "connection_name": "uk-edi.prod.surfshark.com",
+      "ipv4": [
+        "194.88.103.119",
+        "188.240.57.117"
       ],
       "ipv6": null
     },
@@ -1086,24 +1089,8 @@
     {
       "connection_name": "uk-lon.prod.surfshark.com",
       "ipv4": [
-        "178.238.10.98",
-        "138.199.29.135"
-      ],
-      "ipv6": null
-    },
-    {
-      "connection_name": "uk-edi.prod.surfshark.com",
-      "ipv4": [
-        "188.240.57.113",
-        "188.240.57.91"
-      ],
-      "ipv6": null
-    },
-    {
-      "connection_name": "uk-gla.prod.surfshark.com",
-      "ipv4": [
-        "89.37.66.119",
-        "89.37.66.121"
+        "154.47.24.68",
+        "178.238.10.34"
       ],
       "ipv6": null
     },
@@ -1131,24 +1118,24 @@
     {
       "connection_name": "us-bos.prod.surfshark.com",
       "ipv4": [
-        "149.40.50.237",
-        "149.40.50.247"
+        "149.40.50.230",
+        "149.40.50.232"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-nyc.prod.surfshark.com",
       "ipv4": [
-        "146.70.186.131",
-        "194.33.45.90"
+        "194.33.45.88",
+        "146.70.186.187"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-buf.prod.surfshark.com",
       "ipv4": [
-        "64.44.38.251",
-        "172.93.148.187"
+        "198.23.158.92",
+        "198.23.158.90"
       ],
       "ipv6": null
     },
@@ -1162,8 +1149,8 @@
     {
       "connection_name": "us-ash.prod.surfshark.com",
       "ipv4": [
-        "37.19.206.41",
-        "151.240.254.30"
+        "45.144.115.1",
+        "185.156.46.110"
       ],
       "ipv6": null
     },
@@ -1191,160 +1178,159 @@
     {
       "connection_name": "us-dtw.prod.surfshark.com",
       "ipv4": [
-        "199.79.241.75",
-        "206.212.255.139"
+        "206.212.255.101",
+        "206.212.255.99"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-chi.prod.surfshark.com",
       "ipv4": [
-        "143.244.60.164",
-        "103.103.98.37"
+        "138.199.42.178",
+        "149.34.240.107"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-clt.prod.surfshark.com",
       "ipv4": [
-        "192.158.239.196",
-        "151.244.36.38"
+        "192.158.239.199",
+        "151.244.36.41"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-ltm.prod.surfshark.com",
       "ipv4": [
-        "45.43.19.211",
-        "45.43.19.209"
+        "147.124.195.70",
+        "147.124.195.72"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-bna.prod.surfshark.com",
       "ipv4": [
-        "82.26.162.26",
-        "82.26.162.16"
+        "82.26.162.41",
+        "82.26.162.43"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-atl.prod.surfshark.com",
       "ipv4": [
-        "89.222.103.116",
-        "89.222.103.113"
+        "89.222.103.174",
+        "89.222.103.172"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-oma.prod.surfshark.com",
       "ipv4": [
-        "145.223.7.8",
-        "145.223.7.6"
+        "145.223.7.48",
+        "145.223.7.41"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-kan.prod.surfshark.com",
       "ipv4": [
-        "74.80.182.92",
-        "74.80.182.99"
+        "74.80.182.67",
+        "74.80.182.69"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-mia.prod.surfshark.com",
       "ipv4": [
-        "146.70.183.189",
-        "146.70.45.165"
+        "212.102.61.152",
+        "89.38.227.189"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-den.prod.surfshark.com",
       "ipv4": [
-        "169.150.231.194",
-        "212.102.44.111"
+        "64.44.86.157",
+        "64.44.86.155"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-dal.prod.surfshark.com",
       "ipv4": [
-        "169.150.254.73",
-        "169.150.254.71"
+        "37.19.200.116",
+        "212.102.40.78"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-sea.prod.surfshark.com",
       "ipv4": [
-        "149.102.254.9",
-        "149.102.254.7"
+        "212.102.46.46"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-slc.prod.surfshark.com",
       "ipv4": [
-        "172.216.252.12",
-        "172.216.252.10"
+        "172.216.252.32",
+        "172.216.252.30"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-hou.prod.surfshark.com",
       "ipv4": [
-        "149.40.56.19",
-        "149.40.56.12"
+        "149.40.56.17",
+        "149.40.56.14"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-bdn.prod.surfshark.com",
       "ipv4": [
-        "104.255.173.141",
-        "104.255.173.143"
+        "66.235.168.197",
+        "66.235.168.206"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-las.prod.surfshark.com",
       "ipv4": [
-        "79.110.54.109",
-        "79.110.54.107"
+        "79.110.54.99",
+        "82.102.31.61"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-phx.prod.surfshark.com",
       "ipv4": [
-        "45.86.211.128",
-        "45.86.211.27"
+        "45.86.211.1",
+        "45.86.211.3"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-sfo.prod.surfshark.com",
       "ipv4": [
-        "89.117.45.51",
-        "89.117.45.53"
+        "89.117.45.35",
+        "89.117.45.37"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-sjc.prod.surfshark.com",
       "ipv4": [
-        "156.146.54.53",
-        "79.127.185.4"
+        "149.36.48.66",
+        "149.36.48.87"
       ],
       "ipv6": null
     },
     {
       "connection_name": "us-lax.prod.surfshark.com",
       "ipv4": [
-        "89.187.187.88",
-        "89.187.187.86"
+        "169.150.203.194",
+        "169.150.203.196"
       ],
       "ipv6": null
     },
@@ -1358,8 +1344,8 @@
     {
       "connection_name": "uy-mvd.prod.surfshark.com",
       "ipv4": [
-        "212.119.32.34",
-        "212.119.32.36"
+        "212.119.32.20",
+        "212.119.32.18"
       ],
       "ipv6": null
     },
@@ -1374,16 +1360,16 @@
     {
       "connection_name": "ve-car.prod.surfshark.com",
       "ipv4": [
-        "45.149.3.34",
-        "45.149.3.36"
+        "45.149.3.18",
+        "45.149.3.20"
       ],
       "ipv6": null
     },
     {
       "connection_name": "vn-hcm.prod.surfshark.com",
       "ipv4": [
-        "83.97.112.24",
-        "83.97.112.22"
+        "83.97.112.22",
+        "83.97.112.24"
       ],
       "ipv6": null
     }
